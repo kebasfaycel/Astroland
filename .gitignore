@@ -1,0 +1,23 @@
+# dependencies
+/node_modules
+
+# Next.js build output
+/.next/
+/out/
+
+# typescript
+next-env.d.ts
+*.tsbuildinfo
+
+# misc
+.DS_Store
+
+# local env
+.env*
+
+# user-supplied recording for the header Sound toggle (not redistributed)
+/public/audio/stay.mp3
+
+# unused alternate background images kept locally
+/public/galaxy2.jpg
+/public/milkyway-bg.jpg
